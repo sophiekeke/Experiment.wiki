@@ -97,3 +97,33 @@
 ## Conclusion
 
 - **Practical Usefulness**: Even though linear models might sound a little bit too simplistic, in practice, they can be quite useful. Now you understand how linear models work and what their benefits are, you can relate that back to your team and decide when or when not it might be useful to adopt a linear model.
+
+# First-Click Models: From Awareness to Acquisition
+
+## Introduction
+
+- **[Narrator]** First-click attribution can help give credit to the top-of-funnel channels that would otherwise be undervalued with a last-click model. A first-click model has the advantage of being as simple to understand and track as the last-click model, but it's also less likely to be gamed than last-click is.
+
+## Example Scenario
+
+### User Journey
+
+- **Example**: If the user goes from reading a blog post to signing up to an email and then they get an email and click through, after a few days they get retargeted with an ad. The ad would get 100% of the credit for that last click, even though it probably didn't drive the actual purchase. The user was ready to purchase after clicking through to the email and potentially got distracted, saw the ad, and that's what reminded them. So maybe it deserves some credit but definitely not 100% of the credit and it's really the blog post that was driving that intent in the first place, that's where all the traffic came from. Otherwise, you'd have no one to send an email to and no one to retarget.
+- **First-Click Model**: Under first-click, it's a simple model, it just switches. So, instead of 100% of the credit going to the ad, it goes all to the blog.
+
+## When to Use First-Click Attribution
+
+- **Troubling Last-Click Results**: If you're currently using last-click and seeing some troubling results, then moving to first-click can actually usually solve some of the problems that you see.
+- **Top-of-Funnel Channels**: If using a lot of top-of-funnel marketing channels, for example, if you're advertising a lot on social media like Facebook ads, then using first-click can be a good way to give proper credit to those channels because otherwise, you tend to see a lot of the credit goes to bottom-of-funnel channels like Google ads where someone has already decided they're ready to search for the product.
+- **Longer Purchase Cycle**: If your product has a longer purchase cycle, then first-click can give proper credit to the channel that first introduced that user to the business.
+
+## When Not to Use First-Click Attribution
+
+- **Activation Campaigns**: When you're running a lot of activation campaigns. Activation campaigns are for people who are already in your funnel, you know, but they haven't actually purchased yet. In this case, first-click attribution gives all the credit to the first touch and it's not going to give any credit to tell you how well you're doing in your activation campaigns.
+- **Quick Optimization Feedback**: If you need a quick optimization feedback loop, so if you need to make decisions on a day-to-day basis, then first-click might not be the best way to do it because you're giving credit back to channels that had touches a long time ago.
+- **Short Purchase Cycle**: If your product has a short purchase cycle, first-click versus last-click probably isn't going to make a big difference, there's probably only one or two clicks in the entire loop.
+
+## Conclusion
+
+- **Simplicity and Accuracy**: Even though last-click is the default attribution method, a lot of people claim credibly that first-click should be the default instead. It's just as simple and, in many cases, a lot more accurate.
+
