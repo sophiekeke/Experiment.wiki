@@ -149,6 +149,8 @@
 - **As soon as an advertiser gets more sophisticated about attribution, they tend to consider a position-based approach.** Last click, first click, and linear models can sometimes be a bit too simple. So by manually assigning weights based on position, it's possible to customize your model to your business's needs.
 
 ## Example Scenario
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/337abc8d-51cc-44f4-b07e-45089e5bb6ce)
+
 
 ### User Journey
 
@@ -180,6 +182,8 @@
 - **Data-driven models are the most sophisticated, but also the most robust and accurate models available.** Most other attribution models require human intervention to calculate and update. Data-driven models work in the background automatically, and therefore can be less biased.
 
 ## Example Scenario
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/ad7b456b-e8af-4b97-b904-d791f8147471)
+
 
 ### User Journey
 
