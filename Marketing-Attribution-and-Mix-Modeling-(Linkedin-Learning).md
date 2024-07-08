@@ -6,7 +6,7 @@
 
 ## Introduction
 
-- **[Instructor]** Last click attribution is the default model for digital marketing, but that doesn't make it perfect. It's a good enough solution that's easy to understand, which is why it's popular. However, it's important to know the flaws in the last click model.
+- Last click attribution is the default model for digital marketing, but that doesn't make it perfect. It's a good enough solution that's easy to understand, which is why it's popular. However, it's important to know the flaws in the last click model.
 
 ## Examples
 
