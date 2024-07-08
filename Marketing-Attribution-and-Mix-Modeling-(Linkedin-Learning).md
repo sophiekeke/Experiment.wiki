@@ -221,6 +221,9 @@
 - **View-Through Window**: A view-through window is the same, but this is only when the user sees an ad but doesn't click. Any sales or conversions that happen within a specified window of time after that view, usually one day, will be credited to that ad.
 
 ## Example Scenario
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/c6aa6bc2-6dfa-4a99-9503-c83da040d67a)
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/54d11eb7-a4d6-44ac-ae26-f650813a07df)
+
 
 ### User Journey
 
