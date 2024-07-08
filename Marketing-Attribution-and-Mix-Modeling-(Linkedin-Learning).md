@@ -34,3 +34,36 @@
 ## Conclusion
 
 - **Popularity and Issues**: You can't ignore the popularity of last click attribution, but now you know how to explain the issues you can run into when using this model.
+
+# Time Decay and Conversion Lags
+
+## Introduction
+
+- **[Male Instructor]** An ad clicked the same day of a purchase is potentially worth more than an ad clicked a month ago. Time-decay models account for that by giving less credit for touches that happened longer ago. Compared to last click, it shares the credit much more evenly.
+
+## Example Scenario
+
+- **User Journey**: Take this simple example. If the user is reading a blog post 30 days ago, and then signed up for the email, they got an email seven days ago and then clicked through to the email to the website, and then today they saw an ad and then finally decided to purchase. Under the last click model, the ad would get 100% of the credit for that purchase, even though the user had been through the email and the blog, and that potentially weighed in on their decision to purchase.
+- **Time Decay Model**: With a time decay model, that credit would be shared much more evenly. So even though the ad drove the last purchase, it doesn't get 100% of the credit. It gets maybe 50% or 60%. And then that credit decays backwards, so the email gets less credit and the blog gets less credit again, because it was further back in time.
+
+## How Time Decay Works
+
+- **Half-Life Model**: The way you assign the credit based on the amount of time that has passed since the touch is using a half-life model or an exponential decay. The way this works is that you set the half-life, so if the half-life is six days, then every six days, the next touch will get half of the credit that the previous touch did six days ago.
+- **Exponential Decay Curve**: If you draw that on a curve, it shows this exponential decay.
+
+## When to Use Time Decay
+
+- **Increasing Ad Spend**: If you're currently using last click and you're finding that as your ad spend increases, you need something a little bit more complex, then time decay is a good place to start.
+- **Multiple Marketing Channels**: If using multiple marketing channels, time decay can also have a huge advantage over last click because it's sharing that credit more evenly across those multiple touches.
+- **Long Purchase Cycle**: If your product has a longer purchase cycle, then time decay can be a great way to factor that in.
+
+## When Not to Use Time Decay
+
+- **Low Ad Spend**: If you're spending less than 50K a month in ads, it's probably not worth setting all this up. Your results are probably going to look very similar to last click.
+- **Tracking Limitations**: If you can't easily track user behavior over time, for example, if the user browses across multiple websites like Amazon, and you can't track the user when they're over on Amazon, it's going to be really hard for you to tie those user journeys together. In this case, your time decay model will have huge gaps.
+- **Short Purchase Cycle**: If your product has a purchase cycle that's quite short, then time decay probably wouldn't make much of a difference and it's not worth the additional maintenance and overhead to use this model.
+
+## Conclusion
+
+- **Complexity and Accuracy**: Time decay is slightly more complex than the default last click model. So you have to think carefully as to whether it makes sense to use this. But it can drive a huge increase in accuracy by giving credit to the right channels.
+
