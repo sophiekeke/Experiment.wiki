@@ -1,4 +1,5 @@
 # Book Recommendation: Trustworthy Online Controlled Experiments
+https://alexdeng.github.io/causal/randomintro.html
 
 ## Overview
 "Trustworthy Online Controlled Experiments" is a comprehensive guide that provides an in-depth look at the principles and practices of designing, conducting, and analyzing A/B tests and other controlled experiments in an online environment.
