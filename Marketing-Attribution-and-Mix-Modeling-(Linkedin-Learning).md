@@ -56,6 +56,8 @@
 
 - **Half-Life Model**: The way you assign the credit based on the amount of time that has passed since the touch is using a half-life model or an exponential decay. The way this works is that you set the half-life, so if the half-life is six days, then every six days, the next touch will get half of the credit that the previous touch did six days ago.
 - **Exponential Decay Curve**: If you draw that on a curve, it shows this exponential decay.
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/18d0cd49-f049-4f39-a635-51b30a757268)
+
 ![image](https://github.com/sophiekeke/Experiment/assets/44600574/61b09425-12f2-43f0-ac58-508003d4e1e6)
 ![image](https://github.com/sophiekeke/Experiment/assets/44600574/9d4d508c-0af6-4ec9-9f22-d5a8fbaf82a9)
 
