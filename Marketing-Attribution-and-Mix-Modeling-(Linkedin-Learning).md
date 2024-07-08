@@ -56,6 +56,9 @@
 
 - **Half-Life Model**: The way you assign the credit based on the amount of time that has passed since the touch is using a half-life model or an exponential decay. The way this works is that you set the half-life, so if the half-life is six days, then every six days, the next touch will get half of the credit that the previous touch did six days ago.
 - **Exponential Decay Curve**: If you draw that on a curve, it shows this exponential decay.
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/61b09425-12f2-43f0-ac58-508003d4e1e6)
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/9d4d508c-0af6-4ec9-9f22-d5a8fbaf82a9)
+
 
 ## When to Use Time Decay
 
@@ -81,6 +84,8 @@
 - **Sharing the Credit Equally**: That concept feels almost too simplistic, but it can be surprisingly useful. Unlike other models, with linear attribution, you're making no value judgment about how each touch contributed. Credit is always shared equally across all touches, so this model can serve niche channels that otherwise would be buried for lack of data.
 
 ## Example Scenario
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/d3a3d37c-0949-4593-bd08-381bd71802cd)
+
 
 ### User Journey
 
@@ -111,6 +116,7 @@
 - **[Narrator]** First-click attribution can help give credit to the top-of-funnel channels that would otherwise be undervalued with a last-click model. A first-click model has the advantage of being as simple to understand and track as the last-click model, but it's also less likely to be gamed than last-click is.
 
 ## Example Scenario
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/b2c07d88-df38-4e7e-955c-0d0edb366dea)
 
 ### User Journey
 
