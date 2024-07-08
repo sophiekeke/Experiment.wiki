@@ -26,12 +26,6 @@
 ### Bandit Testing
 - **Optimization for Results Over Accuracy**: Bandit testing is an alternative to traditional A/B testing that allocates more traffic to better-performing variations earlier, thus speeding up decision-making at the cost of accuracy.
 
-## Summary
-"Trustworthy Online Controlled Experiments" is a valuable resource for anyone looking to understand the intricacies of online experiments. The book and the accompanying resources provide practical advice, methodological insights, and real-world examples to help practitioners make informed decisions in their testing strategies.
-
-
-Bandit Test
-
 
 # Bandit Testing: Optimizing for Results Over Accuracy
 
