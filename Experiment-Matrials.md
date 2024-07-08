@@ -69,11 +69,15 @@ Bandit testing is an optimization method used to make faster decisions compared 
 - **Speed**: Faster decision-making allows running more iterations and experiments.
 - **Performance**: Reduces the exposure to the worst-performing variations, leading to better average performance.
 - **Automation**: Automatically adjusts the traffic allocation without manual intervention.
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/353978aa-2e1d-4677-a21f-a493aff05751)
+
 
 ## Disadvantages of Bandit Testing
 - **Accuracy**: Quicker decisions can result in more false positives and false negatives.
 - **Scientific Validity**: Less scientific and strategic compared to traditional A/B testing.
 - **Strategic Focus**: Faster testing might lead to less strategic thinking and focus.
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/5ffdb7e7-c454-4ac6-abb5-b5cf0cfff06e)
+
 
 ## Conclusion
 Bandit testing helps avoid wasting resources on poor-performing variations by making faster decisions. However, the trade-off between speed and accuracy is crucial. For strategically important tests, traditional A/B testing may be more suitable despite its slower pace. Understanding this trade-off is essential for building an effective testing strategy.
