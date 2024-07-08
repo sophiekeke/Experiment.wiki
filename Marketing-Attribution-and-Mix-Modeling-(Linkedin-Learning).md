@@ -67,3 +67,33 @@
 
 - **Complexity and Accuracy**: Time decay is slightly more complex than the default last click model. So you have to think carefully as to whether it makes sense to use this. But it can drive a huge increase in accuracy by giving credit to the right channels.
 
+
+# Linear Attribution: Treating All Touches Equally
+
+## Introduction
+
+- **Sharing the Credit Equally**: That concept feels almost too simplistic, but it can be surprisingly useful. Unlike other models, with linear attribution, you're making no value judgment about how each touch contributed. Credit is always shared equally across all touches, so this model can serve niche channels that otherwise would be buried for lack of data.
+
+## Example Scenario
+
+### User Journey
+
+- **Example**: If the user is reading through a blog post and then leaves the website, later is re-targeted with an ad, clicks on the ad, comes back to the website, doesn't purchase, but they do sign up for the email. Then, when they get an email a few days later, they click on that email, and then finally purchase. 
+- **Last Click Model**: Under the last click model, which is default, the email would get 100% of the credit, even though they wouldn't be on the email list in the first place without the ad, and they wouldn't have considered clicking on the ad without the blog post. 
+- **Linear Attribution**: Under linear attribution, that credit would be divided equally. So each one of these channels would get 33.3% of the credit.
+
+## When to Use Linear Attribution
+
+- **Smaller Channels**: When you have lots of smaller channels that individually don't get that much data, this can be a real boon.
+- **Complex Purchase Cycle**: If your product has a complex purchase cycle with multiple touches, then it's also useful to use linear attribution.
+- **Reducing Human Bias**: If you don't have a strong opinion on the relative value of each channel, it's actually a good thing to reduce human bias and just spread the credit equally using linear attribution.
+
+## When Not to Use Linear Attribution
+
+- **Dominant Channels**: When you have one to two channels that are dominant over others or give too much credit to the smaller channels when actually the main channels are the ones driving most of the success.
+- **Limited Budget Optimization**: If you have a limited ability to optimize budgets between these multiple channels, then it's probably not worth using a linear model because you won't be able to make use of the recommendations.
+- **Tracking Limitations**: If you can't easily track user behavior over time, say for example, if you use a third-party checkout system where you can't add your tracking code, then you can cause a lot of issues with your attribution model and there can be big gaps.
+
+## Conclusion
+
+- **Practical Usefulness**: Even though linear models might sound a little bit too simplistic, in practice, they can be quite useful. Now you understand how linear models work and what their benefits are, you can relate that back to your team and decide when or when not it might be useful to adopt a linear model.
