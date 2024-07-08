@@ -158,3 +158,35 @@
 
 - **Complexity and Flexibility**: Position-based models are more complex, but they do give you more flexibility in assigning credit. For the right advertiser, this can make a big difference to performance.
 
+
+# Data-Driven Attribution and Machine Learning
+
+## Introduction
+
+- **Data-driven models are the most sophisticated, but also the most robust and accurate models available.** Most other attribution models require human intervention to calculate and update. Data-driven models work in the background automatically, and therefore can be less biased.
+
+## Example Scenario
+
+### User Journey
+
+- **Example**: Take the example of a user who read some of your blog posts and then signed up for email lists, got an email and came through to the website, but they didn't want to purchase straight away. A few days later they saw an ad, clicked on the ad, and purchased. 
+- **Last Click Model**: On the last click, 100% of the credit would go to the ad, even though the email and the blog also played a big role. 
+- **Data-Driven Model**: With data-driven, the credit would be shared based on the uplift that each channel drives, which is determined algorithmically using machine learning. It might find that the ad deserved a decent amount of credit, but also the blog deserved a lot of credit too, and the email deserved a little bit of credit as well.
+
+## When to Use Data-Driven Attribution
+
+- **No Strong Opinion on Channel Value**: If you don't have a strong opinion on the relative value of channels, you can defer this decision to the algorithm.
+- **Complex Marketing Channel Mix**: If you have a complex marketing channel mix, data-driven models can help figure out the worth of each channel at a scale that a human couldn't possibly calculate.
+- **High Ad Spend**: If you're spending more than 100K a month on ads, then data-driven models start to make more sense to explore.
+
+## When Not to Use Data-Driven Attribution
+
+- **Dominant Channels**: When you have one to two channels that are dominant over others. Mistakes can occur where data-driven models give too much credit to smaller channels that couldn't possibly be driving as many sales as the model suggests.
+- **Lack of Analyst Team**: If you don't have an analyst team to test and validate the model, it can be dangerous to use the data-driven model. In such cases, simpler models like first click or last click are recommended.
+- **Low Ad Spend**: If you're spending less than 100K a month on ads, it probably doesn't make sense to adopt the additional overhead of using data-driven attribution when simpler models can suffice.
+
+## Conclusion
+
+- **Ultimate Attribution Model**: Data-driven is the ultimate attribution model. Although it takes some time to set up and maintain, once it's running, it will automatically steer you towards more ROI.
+
+
