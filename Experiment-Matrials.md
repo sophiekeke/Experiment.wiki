@@ -86,6 +86,10 @@ Bandit testing helps avoid wasting resources on poor-performing variations by ma
 
 ---
 
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/fe329ba6-f0ae-4cb8-9126-f5d8a1932da1)
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/42591bba-22be-41d1-9674-97d7f07c25ab)
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/0c82962b-8b1c-4bfc-950d-b9c7d291add2)
+
 
 
 - **A/B test to the most accurate way to tell what's working, but they can take a lot of time. While they're running, you're giving at least 50% of your traffic to the worst performing variation. For example, in this A/B test version A and version B have been sharing equally, even though version B was the eventual loser. So we've shown the worst variation to a lot of our user base and potentially hurt the conversion rate. 
