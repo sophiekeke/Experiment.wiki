@@ -97,3 +97,49 @@ Bandit testing helps avoid wasting resources on poor-performing variations by ma
 - **Not all of them will actually go through to purchase. So it can be a trade-off that it's tough to make. The way that I think about this is in terms of cascading significance. If we start running an experiment and we see that the early data on CBC click-through rate is good compared to a benchmark. If we're concluding statistical significance that this version is better based on click-through rate, then it's okay to proceed to the next level. We increase the amount that we're spending on that experiment, and then we conclude based on signups and then when it checks out on signups, we increase the investment again, keep the experiment running longer until we get through to statistical significance for people purchasing the product. Now, if you remember the advantage of bandit testing is speed, the experiments had decided more quickly. That also means we can run more iterations so we can experiment with more things, and that can really move the needle. We're also not sharing the worst performing variations for as long, so we should get better performance on average. Bandit testing also works automatically without manual intervention. So I don't have to go review my experiment and, you know, potentially I might forget about that and leave worst performing variation on for too long. Bandit testing would have automatically dialed down that variation for me. The disadvantages of bandit testing, where the experiment is decided too quickly, we have a false positive or false negative. We also don't know what the real best version was, it's less scientific. So if there is something that you're A/B testing that you strategically find very important to know, then it's important to use traditional A/B testing, instead of bandit testing. The increased speed of bandit testing can also lead to less thinking about what to test or a lack of focus. Sometimes the limitations of A/B testing force you to be more strategic, and that strategy is actually what leads you to the best performing variations. Bandit testing can help you avoid wasting money on poor performing test variations. But as we've seen, the increased performance comes at the expense of missing potential winners. Understanding that trade-off is the key to building an effective testing strategy.
 
 
+# Geo and Lift Testing to Prove Incrementality
+
+- A/B tests are ideal for proving what's driving performance. However, in some channels, it's not easy and may even be impossible to run a true A/B test. Geo tests and lift studies are often used to work around these limitations to measure what would have happened without your change and calculate the true incremental uplift.
+
+## Geo Testing
+
+A geo test is the same as an A/B test, except you're randomly assigning geographies instead of assigning users. So for example, if you split the United States into two different groups, you have 25 states in each, and these are randomly assigned, then you can go ahead and make your change in test group B and see how it compares to the control test group A.
+
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/b8e89bb6-ab5f-4cdf-a2b3-0afd6e9fa1f4)
+### When to Use Geo Testing
+
+- It's good to use geo testing when it's difficult to A/B test.
+  - Examples: SEO, TV ads, or new product launches.
+  - You might want to split by geo region or by country if there's a further limitation on regions.
+- It's only useful to use geo testing when the result is strategically very important because there is a lot of setup, time, and maintenance when you're running an experiment like this.
+- If you suspect conversions aren't incremental (if they would have happened anyway) and you need to prove that, then geo testing can be a great tool.
+
+## Example Scenario
+
+Say for example, you're running ads on the last-click attribution model. If you have people who visit the blog and then sign up for the email list, and then they clicked through from the email and then they get re-targeted by an ad before they purchase, potentially that ad didn't have a lot to do with the eventual purchase. If that person was going to purchase anyway and then the ad just re-targeted them at the right time, it could claim 100% of the credit.
+
+## Lift Testing
+
+Lift testing is about splitting the people who would have potentially seen the ad into a baseline and an incremental group. Different channels like Facebook and Google have their own lift testing tools, but you could also run your own.
+
+### How Lift Testing Works
+
+- Split your group into 50% buckets.
+- For the control bucket, show an unrelated ad (all targeting and budgeting the same, but the ad is for a charity or businesses not related to yours).
+- In the incremental group, show your normal ad.
+- Any difference between increments and the baseline is actually a lift, an incremental increase in purchases.
+  - The conversions that came through your baseline would have happened anyway, as you showed a completely unrelated ad.
+
+### When to Use Lift Testing
+
+- It's important to use it when you can track which users were in each test group.
+- If you have tracking issues or if the channel doesn't let you split at a user level, then you potentially need to use geo testing instead.
+- If you're spending more than 100K per month in the channel, then lift testing starts to become really appealing, and it becomes very important to run a lift test to make sure that channel is incremental.
+- If you suspect reporting is overinflated, as in the instance of the retargeting example mentioned earlier, then it's also very important to use a lift test.
+
+## Conclusion
+
+We can't always be as scientific as we like due to the nature of how some marketing channels work, but with geo and lift tests, we can make decisions much more confidently.
+
+
+
