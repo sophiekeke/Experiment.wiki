@@ -1,20 +1,34 @@
-Book Recommendation:
-Trustworthy Online Controlled Experiments
+# Book Recommendation: Trustworthy Online Controlled Experiments
 
+## Overview
+"Trustworthy Online Controlled Experiments" is a comprehensive guide that provides an in-depth look at the principles and practices of designing, conducting, and analyzing A/B tests and other controlled experiments in an online environment.
 
+## Useful Links
 
-https://alexdeng.github.io/causal/randomintro.html
+- **Introduction to Randomized Controlled Experiments**:
+  [Introduction to Randomized Controlled Experiments](https://alexdeng.github.io/causal/randomintro.html)
 
-https://exp-platform.com/rules-of-thumb/
-355*skewness**2
+- **Rules of Thumb**:
+  [Rules of Thumb](https://exp-platform.com/rules-of-thumb/) (Note: 355 * skewness^2 is a useful heuristic mentioned here)
 
+- **Guide to A/B Testing - Summary of Trustworthy Online Controlled Experiments**:
+  [Guide to A/B Testing](https://medium.com/@deepti.agl16/guide-to-a-b-testing-summary-of-trustworthy-online-controlled-experiments-end-to-end-example-cb4c6402eaae)
 
-https://medium.com/@deepti.agl16/guide-to-a-b-testing-summary-of-trustworthy-online-controlled-experiments-end-to-end-example-cb4c6402eaae
-https://brandahuang.medium.com/book-notes-1-trustworthy-online-controlled-experiments-22bf60f9fbd4
+- **Book Notes on Trustworthy Online Controlled Experiments**:
+  [Book Notes](https://brandahuang.medium.com/book-notes-1-trustworthy-online-controlled-experiments-22bf60f9fbd4)
 
-** Other Topic
-linkedin Marketing Attribution and Mix Modeling
-https://www.linkedin.com/learning/marketing-attribution-and-mix-modeling/bandit-testing-optimizing-for-results-over-accuracy?autoSkip=true&resume=false&u=95232193
+## Other Topics
+
+### Marketing Attribution and Mix Modeling
+- **LinkedIn Learning Course**:
+  [Marketing Attribution and Mix Modeling](https://www.linkedin.com/learning/marketing-attribution-and-mix-modeling/bandit-testing-optimizing-for-results-over-accuracy?autoSkip=true&resume=false&u=95232193)
+
+### Bandit Testing
+- **Optimization for Results Over Accuracy**: Bandit testing is an alternative to traditional A/B testing that allocates more traffic to better-performing variations earlier, thus speeding up decision-making at the cost of accuracy.
+
+## Summary
+"Trustworthy Online Controlled Experiments" is a valuable resource for anyone looking to understand the intricacies of online experiments. The book and the accompanying resources provide practical advice, methodological insights, and real-world examples to help practitioners make informed decisions in their testing strategies.
+
 
 Bandit Test
 
