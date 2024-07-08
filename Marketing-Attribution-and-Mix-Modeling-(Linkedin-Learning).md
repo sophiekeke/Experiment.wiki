@@ -12,12 +12,18 @@
 
 ### Simple User Journey
 - **Example**: If we take a simple example where a user clicks on an ad and then immediately purchases, that's simple. We know that that ad deserves 100% of the credit.
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/9e41a2af-c799-43d2-9f18-a769e7b3d69d)
+
 
 ### Complex User Journey
 - **Example**: If the user has a slightly more complex user journey, and more realistic user journey, where they click on an ad and then visit a blog, under the last click model, the blog would get 100% of the credit for the purchase because it was the last thing that happened or the last click before the purchase.
 
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/6d616b9a-7768-4c34-8162-5384bc60e9ff)
+
 ### Reversed Roles
 - **Example**: In this third example, we could see the roles reversed. If the blog came first, and then we retargeted the user with an ad, then the ad would get 100% of the credit, even though it was potentially the blog that got them interested in purchasing in the first place.
+
+![image](https://github.com/sophiekeke/Experiment/assets/44600574/5e4cdb4e-3f41-406d-822c-ce0b690d0757)
 
 ## When to Use Last Click
 
