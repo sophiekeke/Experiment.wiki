@@ -127,3 +127,34 @@
 
 - **Simplicity and Accuracy**: Even though last-click is the default attribution method, a lot of people claim credibly that first-click should be the default instead. It's just as simple and, in many cases, a lot more accurate.
 
+
+# Position-Based Models and Assigning Credit
+
+## Introduction
+
+- **As soon as an advertiser gets more sophisticated about attribution, they tend to consider a position-based approach.** Last click, first click, and linear models can sometimes be a bit too simple. So by manually assigning weights based on position, it's possible to customize your model to your business's needs.
+
+## Example Scenario
+
+### User Journey
+
+- **Example**: If a customer read your blog a few weeks ago and signed up for the email list, then an email came through and they clicked on that and then came to the website, but decided not to buy straight away. Then they saw an ad a few days later, clicked on the ad, and purchased. 
+- **Last Click Model**: Under last click, 100% of the credit would go to the ad. 
+- **Position-Based Model**: Under position-based, you can choose how that credit gets assigned. For example, you can give more credit to the first and last touches and then spread the rest of the credit between the intermediate touches. In this case, you're giving most of the credit to the blog and ad, and then giving some credit to the email.
+
+## When to Use a Position-Based Approach
+
+- **Sophisticated Model Need**: If you're in need of a more sophisticated model, then position-based is usually what people move to.
+- **Multiple Marketing Channels**: If using multiple marketing channels, or if you have a long customer journey, then position-based can also be quite useful.
+- **High Ad Spend**: If you're spending more than 100K a month on ads, that's usually the point where you start to get into this more sophisticated model, and it's worth hiring someone in the data science or analytics team to start looking at this type of problem.
+
+## When Not to Use Position-Based Attribution
+
+- **Dominant Channels**: When you have one to two channels that are dominant over others, because they probably do deserve most of the credit. In this case, using position-based can assign credit to other channels that are less meaningful.
+- **Lack of Analytical Resources**: If you don't have a strong opinion of relative value, haven't done the analysis, or don't have the team to do the analysis, then position-based can be a little bit too complex compared to what you would get from a first or last touch model.
+- **Low Ad Spend**: If you're spending less than 100K per month on ads, usually all of your attribution models come out roughly the same. So it's not usually worth the additional overhead to migrate to a position-based model.
+
+## Conclusion
+
+- **Complexity and Flexibility**: Position-based models are more complex, but they do give you more flexibility in assigning credit. For the right advertiser, this can make a big difference to performance.
+
