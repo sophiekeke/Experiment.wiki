@@ -190,3 +190,46 @@
 - **Ultimate Attribution Model**: Data-driven is the ultimate attribution model. Although it takes some time to set up and maintain, once it's running, it will automatically steer you towards more ROI.
 
 
+# Click Windows and View-Through Conversions
+
+## Introduction
+
+- **[Instructor]** Click-based models are well-trusted because they're less likely to give too much credit. After all, someone clicked on the ad. However, viewing an ad can also convince you to buy, even if you don't click. For example, we all watch TV ads and see billboards, and that shapes our behavior, even though there's no way to click.
+
+## Attribution of View-Throughs
+
+- **Value of Views**: How do we properly attribute value to view-throughs and what window do we count the value of views, and for that matter, clicks?
+- **Click-Through Window**: A click-through window is a period in which a user clicks on an ad and then any sales or conversions that happen within that window, typically seven or 30 days after the click, will be credited to that ad.
+- **View-Through Window**: A view-through window is the same, but this is only when the user sees an ad but doesn't click. Any sales or conversions that happen within a specified window of time after that view, usually one day, will be credited to that ad.
+
+## Example Scenario
+
+### User Journey
+
+- **Example**: If the user clicked an ad eight days ago, then visited the blog yesterday and then viewed an ad today, then purchased. 
+- **30-Day Click Window**: If you have a 30-day click window and no view-through window, then the ad would get 100% of the credit.
+- **One-Day View-Through Window**: Even with a one-day view-through window, the ad would still get 100% of the credit because the second ad was only viewed and not clicked.
+
+### Impact of Different Windows
+
+- **Seven-Day Click and One-Day View Window**: If the first click was eight days ago, it wasn't within the click window. Therefore, no click in the seven-day window means 100% of the credit goes to the second ad that was viewed and not clicked.
+
+## Platform Differences and Organic Impact
+
+- **Platform Credit Allocation**: Most ad platforms don't give any credit to other channels, just to the ad platform itself. Visiting the blog, even though impactful, gets zero credit.
+- **Analytics Discrepancies**: Different platforms measure things in different ways, causing numbers that don't add up in analytics.
+
+### Organic Channels Ignored
+
+- **Ad Platforms vs. Analytics**: Advertising platforms ignore the impact of organic channels, giving 100% of the credit to the ads. Website analytics (e.g., Google Analytics) doesn't know about ad views from platforms like Facebook or Google Ads, potentially undercounting the value of view-throughs.
+
+## Recommendations
+
+- **Avoid Generous View-Through Windows**: Especially for remarketing campaigns, as those people were probably likely to purchase anyway, and view-through might claim too much credit.
+- **Choose Appropriate Click Windows**: Choose click windows that match your product life cycle based on how long it typically takes for a user to purchase.
+- **Validate Assumptions**: Run a deprivation test to validate any assumptions on attribution by switching ads off and on again and comparing the difference.
+
+## Conclusion
+
+- **Understanding Measurement Differences**: Click-and-view windows make attribution more complicated but are key to understanding measurement differences across platforms.
+
