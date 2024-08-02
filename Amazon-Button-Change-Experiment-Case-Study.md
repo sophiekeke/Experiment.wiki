@@ -23,6 +23,32 @@
 ![image](https://github.com/user-attachments/assets/03114a7b-ee26-4a4a-a6c2-1c35df71071a)
 
 
+# [1] Defining the Success Metric
+
+## A. Click-Through-Rate (CTR)
+
+A novice AB experimenter will most likely suggest CTR as the success metric for the experiment as the effectiveness of the "Buy Now" button can be measured by the number of clicks per item page visits. For instance, a novice experimenter would assume that there is one-page visit per user as seen in the "Clicks" table below. Given that two users, A + B, clicked out of three users, the experimenter would measure the CTR as \( \frac{2}{3} \approx 0.667 \).
+
+| User | Clicked |
+|------|---------|
+| A    | 1       |
+| B    | 0       |
+| C    | 1       |
+
+However, this metric is problematic as a single user can visit multiple item pages over the course of multiple sessions, which means that multiple observations are produced per user as seen in the "Event Log" table below. And, in most statistical tests, including Z-Tests, T-Tests, and non-parametric tests, the underlying assumption of the test is that the observations are independent. Therefore, CTR is not an appropriate metric.
+
+So how does one account for the multiple events per user? **The answer is to normalize multiple events using an aggregate function + a constraint.**
+
+
+| User | Session | Item | Clicked |
+|------|---------|------|---------|
+| A    | 1       | A    | 1       |
+| A    | 1       | B    | 0       |
+| A    | 1       | C    | 1       |
+| A    | 2       | D    | 1       |
+| B    | 1       | A    | 1       |
+
+
 
 
 https://medium.com/datainterview/crack-the-data-scientist-case-interview-by-an-ex-google-data-scientist-f44da750cffe
