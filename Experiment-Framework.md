@@ -33,3 +33,29 @@ Based on the product goal, an experimentation goal is to improve a particular fe
 
 
 ![image](https://github.com/user-attachments/assets/1fe37ed9-5746-4694-8a2f-fb3c3156a232)
+![image](https://github.com/user-attachments/assets/dc5a5a37-b403-4230-8e63-5dc8f4a0c058)
+# Product Breakdown
+
+To know what to test in a product, start by understanding the core product aspects.
+
+1. **Problem**
+   - What is the problem that the product solves?
+
+2. **Users**
+   - Who are the users using the product?
+
+3. **Onboarding**
+   - What is the onboarding process of the product?
+
+4. **Journey**
+   - What is the user experience from the beginning to the end of a task?
+
+5. **Reward**
+   - How does the product reward users?
+
+6. **Retention**
+   - How does the product retain current users?
+
+7. **Growth**
+   - How does the product grow users?
+
