@@ -85,3 +85,20 @@ To know what to test in a product, start by understanding the core product aspec
 - Examples: Total, Average, Count
 
 
+![image](https://github.com/user-attachments/assets/f2c3d20a-586b-4298-a040-9f47b4eeba19)
+# AAARRg!
+
+### Acquisition
+**How do customers find you?**
+
+### Activation
+**How quickly do customers sign-up?**
+
+### Retention
+**How long do customers stay active?**
+
+### Referral
+**How do customers let others know about your product?**
+
+### Revenue
+**How do you increase revenue?**
