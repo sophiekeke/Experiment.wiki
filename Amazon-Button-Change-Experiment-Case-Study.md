@@ -21,6 +21,7 @@
 
 ![image](https://github.com/user-attachments/assets/4bc174cf-fa0b-4ac2-8da3-6d2dfa29ac12)
 
+MDE: Minimal detect effect
 
 ![image](https://github.com/user-attachments/assets/2d2d4043-bb88-4def-a759-ab60bf308d54)
 
