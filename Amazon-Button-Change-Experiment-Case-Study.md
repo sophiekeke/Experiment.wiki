@@ -38,7 +38,7 @@ A novice AB experimenter will most likely suggest CTR as the success metric for 
 However, this metric is problematic as a single user can visit multiple item pages over the course of multiple sessions, which means that multiple observations are produced per user as seen in the "Event Log" table below. And, in most statistical tests, including Z-Tests, T-Tests, and non-parametric tests, the underlying assumption of the test is that the observations are independent. Therefore, CTR is not an appropriate metric.
 
 So how does one account for the multiple events per user? **The answer is to normalize multiple events using an aggregate function + a constraint.**
-** you also have to think about the constraint because when a user participates in an experiment, how long are you observing this user for? Is it time-based? Do you want to observe how the user behaves over the next 24 hours after enrolling in the experiment, or do you want to observe within perhaps the first user session? **
+**you also have to think about the constraint because when a user participates in an experiment, how long are you observing this user for? Is it time-based? Do you want to observe how the user behaves over the next 24 hours after enrolling in the experiment, or do you want to observe within perhaps the first user session?**
 
 So I go on amazon.com, I interact, and I accept amazon.com as the thing that matters to the experiment. Those are often the two elements that need consideration.
 
