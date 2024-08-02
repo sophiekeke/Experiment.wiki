@@ -145,3 +145,8 @@ Google 360 overview Product
 ### Segmentation
 **A set of metrics that further explains the variability among segments**
 
+
+# Case Study
+![image](https://github.com/user-attachments/assets/59ee0855-adcf-40fe-81bd-bf06840f0a61)
+
+
