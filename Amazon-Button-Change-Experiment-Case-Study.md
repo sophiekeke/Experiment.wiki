@@ -59,7 +59,6 @@ Instead of using CTR, count the number of clicks per user with a constraint on h
 
 For instance, sum the number of clicks within the first session per user. Summing the clicks accounts for multiple item page visits. Constraining within the first session ensures that you account for the items promptly. When you average the number of clicks across users per group, ultimately the success metric of the experiment becomes: **Avg(# of clicks within the first session per user)**
 
-![image](https://github.com/user-attachments/assets/455ef0db-3192-4825-a90c-7a9e7530c2b8)
 
 
 
