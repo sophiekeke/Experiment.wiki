@@ -48,6 +48,7 @@ So how does one account for the multiple events per user? **The answer is to nor
 | A    | 2       | D    | 1       |
 | B    | 1       | A    | 1       |
 
+![image](https://github.com/user-attachments/assets/69287902-17f9-49e8-8811-690d1a41228a)
 
 
 
