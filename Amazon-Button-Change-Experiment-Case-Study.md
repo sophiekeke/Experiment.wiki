@@ -17,6 +17,9 @@
 
 ![image](https://github.com/user-attachments/assets/2d2d4043-bb88-4def-a759-ab60bf308d54)
 
+![image](https://github.com/user-attachments/assets/03114a7b-ee26-4a4a-a6c2-1c35df71071a)
+
+
 
 
 https://medium.com/datainterview/crack-the-data-scientist-case-interview-by-an-ex-google-data-scientist-f44da750cffe
