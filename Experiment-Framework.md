@@ -34,9 +34,13 @@ Based on the product goal, an experimentation goal is to improve a particular fe
 
 
 
+
 ![image](https://github.com/user-attachments/assets/1fe37ed9-5746-4694-8a2f-fb3c3156a232)
 
+
+
 ![image](https://github.com/user-attachments/assets/dc5a5a37-b403-4230-8e63-5dc8f4a0c058)
+
 # Product Breakdown
 
 To know what to test in a product, start by understanding the core product aspects.
