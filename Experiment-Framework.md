@@ -86,6 +86,7 @@ To know what to test in a product, start by understanding the core product aspec
 
 
 ![image](https://github.com/user-attachments/assets/f2c3d20a-586b-4298-a040-9f47b4eeba19)
+Funnel Ecommence
 # AAARRg!
 
 ### Acquisition
