@@ -67,9 +67,9 @@ To know what to test in a product, start by understanding the core product aspec
 7. **Growth**
    - How does the product grow users?
 
-![image](https://github.com/user-attachments/assets/f41eb59b-7c9f-42ad-abf0-7f13ed14be21)
 
 
 ![image](https://github.com/user-attachments/assets/db331829-f110-45f4-9c9b-689ddbecc033)
+
 
 
