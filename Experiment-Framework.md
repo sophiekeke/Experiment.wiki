@@ -12,3 +12,22 @@ Based on the business goal, the product goal is to provide tangible value to use
 Based on the product goal, an experimentation goal is to improve a particular feature of a product.
 
 [Watch the related video](https://youtu.be/5Qw05CvbH1g?feature=shared)
+
+- **Apple**: Mission Statement - "Bringing the best user experience to its customer through innovative hardware, software and services."
+
+### Product
+Based on the business goal, the product goal is to provide tangible value to users.
+
+- **iPhone**: A smartphone for contacts, work, notes, and entertainment.
+- **iPad**: An easy-to-use smart tablet for work, notes, and entertainment.
+- **Apple Music**: A streaming service that provides a selection of millions of songs.
+
+### Experimentation
+Based on the product goal, an experimentation goal is to improve a particular feature of a product.
+
+- **iPhone**: Test a new facial recognition that allows users to unlock the phone without manually entering the passcode - *improve engagement*.
+- **iPad**: Test a new hand gesture that reduces deletion or undo-rate of a task on Notes - *improve engagement*.
+- **Apple Music**: Launch personalized marketing campaign to acquire new users - *improve user growth*.
+
+
+![image](https://github.com/user-attachments/assets/1fe37ed9-5746-4694-8a2f-fb3c3156a232)
