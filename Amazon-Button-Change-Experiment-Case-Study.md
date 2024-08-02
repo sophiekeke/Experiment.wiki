@@ -50,6 +50,14 @@ So I go on amazon.com, I interact, and I accept amazon.com as the thing that mat
 | A    | 1       | C    | 1       |
 | A    | 2       | D    | 1       |
 | B    | 1       | A    | 1       |
+| B    | 1       | B    | 0       |
+| B    | 1       | C    | 0       |
+| C    | 1       | B    | 1       |
+| C    | 2       | C    | 1       |
+
+Instead of using CTR, count the number of clicks per user with a constraint on how long you observe the behavior for the experiment.
+
+For instance, sum the number of clicks within the first session per user. Summing the clicks accounts for multiple item page visits. Constraining within the first session ensures that you account for the items promptly. When you average the number of clicks across users per group, ultimately the success metric of the experiment becomes: **Avg(# of clicks within the first session per user)**
 
 ![image](https://github.com/user-attachments/assets/455ef0db-3192-4825-a90c-7a9e7530c2b8)
 
