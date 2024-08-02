@@ -70,6 +70,18 @@ To know what to test in a product, start by understanding the core product aspec
 
 
 ![image](https://github.com/user-attachments/assets/db331829-f110-45f4-9c9b-689ddbecc033)
+# Metric Recipe
 
+### 1) Action
+**What is the main action you are measuring?**
+- Examples: Click, View, Post
+
+### 2) Unit of Analysis
+**At what level do you want to measure the action?**
+- Examples: User, Session, Month
+
+### 3) Statistical Function
+**How do you want to quantify the action?**
+- Examples: Total, Average, Count
 
 
