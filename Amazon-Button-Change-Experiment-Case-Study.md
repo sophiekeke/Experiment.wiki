@@ -8,3 +8,7 @@
 
 ![image](https://github.com/user-attachments/assets/16ca1fcd-3fd8-461d-96a1-5655c65fbd23)
 
+
+
+
+https://medium.com/datainterview/crack-the-data-scientist-case-interview-by-an-ex-google-data-scientist-f44da750cffe
