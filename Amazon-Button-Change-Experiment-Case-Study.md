@@ -51,7 +51,7 @@ So I go on amazon.com, I interact, and I accept amazon.com as the thing that mat
 | A    | 2       | D    | 1       |
 | B    | 1       | A    | 1       |
 
-![image](https://github.com/user-attachments/assets/69287902-17f9-49e8-8811-690d1a41228a)
+![image](https://github.com/user-attachments/assets/455ef0db-3192-4825-a90c-7a9e7530c2b8)
 
 
 
