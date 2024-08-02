@@ -59,6 +59,7 @@ Instead of using CTR, count the number of clicks per user with a constraint on h
 
 For instance, sum the number of clicks within the first session per user. Summing the clicks accounts for multiple item page visits. Constraining within the first session ensures that you account for the items promptly. When you average the number of clicks across users per group, ultimately the success metric of the experiment becomes: **Avg(# of clicks within the first session per user)**
 
+**Note: Due to the user already seeing the green button in the 1st session, it's hard to say the 2nd session and forward have no impact on it. Therefore, those two observations are not independent, so you violate the statistical properties of what you need for a hypothesis test.**
 
 
 
