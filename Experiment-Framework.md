@@ -10,3 +10,5 @@ Based on the business goal, the product goal is to provide tangible value to use
 
 ### Experimentation
 Based on the product goal, an experimentation goal is to improve a particular feature of a product.
+
+[Watch the related video](https://youtu.be/5Qw05CvbH1g?feature=shared)
