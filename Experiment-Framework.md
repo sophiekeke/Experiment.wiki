@@ -86,7 +86,7 @@ To know what to test in a product, start by understanding the core product aspec
 
 
 ![image](https://github.com/user-attachments/assets/f2c3d20a-586b-4298-a040-9f47b4eeba19)
-Funnel Ecommence
+Funnel E-commerce like Amazon, shopping
 # AAARRg!
 
 ### Acquisition
@@ -103,3 +103,7 @@ Funnel Ecommence
 
 ### Revenue
 **How do you increase revenue?**
+
+![image](https://github.com/user-attachments/assets/9d497488-59a6-4ca0-a9da-b58c28bd6627)
+Google
+
