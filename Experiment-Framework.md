@@ -104,8 +104,44 @@ Funnel E-commerce like Amazon, shopping
 ### Revenue
 **How do you increase revenue?**
 
+
+
 Google 360 overview Product
 ![image](https://github.com/user-attachments/assets/9d497488-59a6-4ca0-a9da-b58c28bd6627)
 
+# HEART
 
+### #1 Happiness
+**How satisfied and happy are your customers?**
+
+### #2 Engagement
+**How are customers engaged on your product?**
+
+### #3 Acquisition
+**How many new visitors are you getting per month?**
+
+### #4 Retention
+**What are the daily and monthly active users?**
+
+### #5 Task Success
+**How long does it take for a user to complete a task?**
+
+![image](https://github.com/user-attachments/assets/e5cc7af9-fa08-4546-bc52-66ce1c3ba993)
+
+# Metric Hierarchy
+
+### The North Star Metric
+**The best measure for the company's progress towards its mission statement**
+
+### Driver Metric
+**The primary KPI measured at the product level; often used in AB testing**
+
+### Guardrail Metrics
+**A set of business and validity metrics that guardrails against a faulty experiment**
+
+### Secondary Metrics
+**A set of metrics that track the micro-interactions of a user; helps further explain the driver metric**
+
+### Segmentation
+**A set of metrics that further explains the variability among segments**
 
