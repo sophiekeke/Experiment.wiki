@@ -1,6 +1,8 @@
 # Experiment Goals in Three Levels
 
 An experiment is designed to improve the quality of a product, thereby contributing to the growth of a business.
+![image](https://github.com/user-attachments/assets/92435c02-7292-4052-9ddc-5872bb9ea161)
+
 
 ### Business
 A business captures its primary goal to users in the form of a "mission statement".
