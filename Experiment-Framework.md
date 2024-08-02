@@ -105,5 +105,6 @@ Funnel E-commerce like Amazon, shopping
 **How do you increase revenue?**
 
 ![image](https://github.com/user-attachments/assets/9d497488-59a6-4ca0-a9da-b58c28bd6627)
+
 Google
 
